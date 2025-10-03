@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+        <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Basic Food Ordering System</title>
+
+
+</head>
+
+<body>
+    <h1>Food Ordering System</h1>
+    <b>Menu:</b><br>
+    <input type="checkbox" id="carbonara" value="Carbonara"> Carbonara<br>
+    <input type="checkbox" id="garlicbread" value="Garlic Bread"> Garlic Bread<br>
+    <input type="checkbox" id="caesarsalad" value="Caesar Salad"> Caesar Salad<br>
+    <input type="checkbox" id="icedtea" value="Iced Tea"> Iced Tea<br>
+    <input type="checkbox" id="sparklingwater" value="Sparkling Water"> Sparkling Water<br>
+    <br>
+    <b>Customer Details:</b><br>
+    <input type="text" id="name" placeholder="Name"><br>
+    <input type="text" id="address" placeholder="Address"><br>
+    <input type="text" id="contact" placeholder="Contact number"><br>
+    <button py-click="create_order">Create Order</button>
+    <br><br>
+    <div id="output"></div>
+
+    <script type="py" src="main.py"></script>
+
+</body>
+</html>
